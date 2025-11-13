@@ -1,0 +1,23 @@
+PDF reader
+
+
+I would like to build an app with a user-friendly streamlit interface. The purpose is to allow users to load one or many PDF documents and the app will read the pdfs and store the data. The interface will then provide semantic search on the data and provide some filters based on relevant metadata found in the loaded files so users can easily search and understand the documents they have loaded. I will be using python in VSC as a starting point and I have some experience but would like you to walk me through this process step by step and explain what each step is doing, how to do it and explain if it is the best way to do it or if there are alternatives I could use and should think about. 
+
+Please start with the basic setup including creating and activating the virtual environment in my project, requirements.txt file and the .gitignore and .env files
+
+Features
+Document Processing: Load and process PDF documents using PyPDF.
+
+Text Chunking: Split documents into manageable chunks using LangChain’s RecursiveCharacterTextSplitter or similar
+
+Embedding Generation: Convert text chunks into numerical vectors (embeddings) using OpenAI’s embedding model if this is the most efficiency way to do it
+
+Vector Database: Store and query embeddings with ChromaDB for efficient searches - I'd also like to look at how I can load to a database that stores the metadata in a more traditional database format
+
+Retrieval-Augmented Generation (RAG): Retrieve relevant document sections and generate structured responses with an LLM.
+
+Structured Outputs: Define desired output formats (e.g., title as string, year as integer) and receive responses in a structured format.
+
+Web Interface: A user-friendly interface built with Streamlit but everything setup in a way that I could wrap the relevant back end modules in FASTAPI and build a more advanced react type front end 
+
+Dockerized Deployment: Containerize the application for cross-platform compatibility and easy deployment.
